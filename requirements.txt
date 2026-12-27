@@ -3,5 +3,5 @@ pyrogrammod==2.4.1
 py-tgcalls[pyrogram]==3.0.1
 python-dotenv
 yt-dlp
-tgcrypto
+
 
